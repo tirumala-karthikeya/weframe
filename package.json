@@ -1,0 +1,56 @@
+{
+  "name": "weframe-event-booking",
+  "version": "1.0.0",
+  "description": "Multi-tenant event booking system with Payload CMS",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed": "tsx src/seed.ts",
+    "seed-simple": "tsx src/seed-simple.ts",
+    "seed-minimal": "tsx src/seed-minimal.ts",
+    "seed-mongodb": "tsx src/mongodb-seed.ts",
+    "server": "node server.js",
+    "payload": "payload"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.0",
+    "next": "^14.0.0",
+    "payload": "^2.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/node": "^20.8.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^8.52.0",
+    "eslint-config-next": "^14.0.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.3.0",
+    "tsx": "^4.6.0",
+    "typescript": "^5.2.0"
+  },
+  "keywords": [
+    "payload-cms",
+    "nextjs",
+    "event-booking",
+    "multi-tenant"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
